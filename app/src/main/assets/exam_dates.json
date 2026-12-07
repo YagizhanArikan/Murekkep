@@ -1,0 +1,221 @@
+{
+  "verifiedOn": "2026-12-06",
+  "exams": [
+    {
+      "id": "msu-2027",
+      "examType": "MSU",
+      "title": "2027 MSÜ",
+      "date": "2027-03-20",
+      "startsAt": null,
+      "source": "https://www.osym.gov.tr/Sayfa/SinavTakvimi"
+    },
+    {
+      "id": "tus-2027-1",
+      "examType": "TUS",
+      "title": "2027 TUS 1. Dönem",
+      "date": "2027-03-27",
+      "startsAt": null,
+      "source": "https://www.osym.gov.tr/Sayfa/SinavTakvimi"
+    },
+    {
+      "id": "yds-2027-1",
+      "examType": "YDS",
+      "title": "2027 YDS/1",
+      "date": "2027-03-28",
+      "startsAt": null,
+      "source": "https://www.osym.gov.tr/Sayfa/SinavTakvimi"
+    },
+    {
+      "id": "ales-2027-1",
+      "examType": "ALES",
+      "title": "2027 ALES/1",
+      "date": "2027-04-18",
+      "startsAt": null,
+      "source": "https://www.osym.gov.tr/Sayfa/SinavTakvimi"
+    },
+    {
+      "id": "meb-ags-2027",
+      "examType": "MEB_AGS",
+      "title": "2027 MEB-AGS",
+      "date": "2027-05-08",
+      "startsAt": null,
+      "source": "https://www.osym.gov.tr/Sayfa/SinavTakvimi"
+    },
+    {
+      "id": "lgs-2027",
+      "examType": "LGS",
+      "title": "2027 LGS",
+      "date": "2027-06-13",
+      "startsAt": null,
+      "source": "https://www.meb.gov.tr/lgs-kapsamindaki-merkezi-sinavin-tarihi-belli-oldu//haber/42348/tr"
+    },
+    {
+      "id": "tyt-2027",
+      "examType": "TYT",
+      "title": "2027 YKS – TYT",
+      "date": "2027-06-19",
+      "startsAt": null,
+      "source": "https://www.osym.gov.tr/Sayfa/SinavTakvimi"
+    },
+    {
+      "id": "ayt-2027",
+      "examType": "AYT",
+      "title": "2027 YKS – AYT",
+      "date": "2027-06-20",
+      "startsAt": null,
+      "source": "https://www.osym.gov.tr/Sayfa/SinavTakvimi"
+    },
+    {
+      "id": "ydt-2027",
+      "examType": "YDT",
+      "title": "2027 YKS – YDT",
+      "date": "2027-06-20",
+      "startsAt": null,
+      "source": "https://www.osym.gov.tr/Sayfa/SinavTakvimi"
+    },
+    {
+      "id": "ales-2027-2",
+      "examType": "ALES",
+      "title": "2027 ALES/2",
+      "date": "2027-07-11",
+      "startsAt": null,
+      "source": "https://www.osym.gov.tr/Sayfa/SinavTakvimi"
+    },
+    {
+      "id": "dgs-2027",
+      "examType": "DGS",
+      "title": "2027 DGS",
+      "date": "2027-07-18",
+      "startsAt": null,
+      "source": "https://www.osym.gov.tr/Sayfa/SinavTakvimi"
+    },
+    {
+      "id": "tus-2027-2",
+      "examType": "TUS",
+      "title": "2027 TUS 2. Dönem",
+      "date": "2027-08-22",
+      "startsAt": null,
+      "source": "https://www.osym.gov.tr/Sayfa/SinavTakvimi"
+    },
+    {
+      "id": "kpss-lisans-a-2027",
+      "examType": "KPSS_LISANS",
+      "title": "2027 KPSS A Grubu – Genel Yetenek ve Genel Kültür",
+      "date": "2027-09-12",
+      "startsAt": null,
+      "source": "https://www.osym.gov.tr/Sayfa/SinavTakvimi"
+    },
+    {
+      "id": "dus-2027",
+      "examType": "DUS",
+      "title": "2027 DUS",
+      "date": "2027-10-24",
+      "startsAt": null,
+      "source": "https://www.osym.gov.tr/Sayfa/SinavTakvimi"
+    },
+    {
+      "id": "yds-2027-2",
+      "examType": "YDS",
+      "title": "2027 YDS/2",
+      "date": "2027-11-21",
+      "startsAt": null,
+      "source": "https://www.osym.gov.tr/Sayfa/SinavTakvimi"
+    },
+    {
+      "id": "ales-2027-3",
+      "examType": "ALES",
+      "title": "2027 ALES/3",
+      "date": "2027-11-28",
+      "startsAt": null,
+      "source": "https://www.osym.gov.tr/Sayfa/SinavTakvimi"
+    },
+    {
+      "id": "kpss-onlisans-next",
+      "examType": "KPSS_ONLISANS",
+      "title": "KPSS Ön Lisans – Sıradaki oturum",
+      "date": null,
+      "startsAt": null,
+      "source": "https://www.osym.gov.tr/Sayfa/SinavTakvimi"
+    },
+    {
+      "id": "kpss-ortaogretim-next",
+      "examType": "KPSS_ORTAOGRETIM",
+      "title": "KPSS Ortaöğretim – Sıradaki oturum",
+      "date": null,
+      "startsAt": null,
+      "source": "https://www.osym.gov.tr/Sayfa/SinavTakvimi"
+    },
+    {
+      "id": "ales-2026-3",
+      "examType": "ALES",
+      "title": "2026 ALES/3",
+      "date": "2026-11-29",
+      "startsAt": "2026-11-29T10:15:00+03:00",
+      "source": "https://www.osym.gov.tr/Sayfa/SinavTakvimi"
+    },
+    {
+      "id": "yds-2026-2",
+      "examType": "YDS",
+      "title": "2026 YDS/2",
+      "date": "2026-11-22",
+      "startsAt": "2026-11-22T10:15:00+03:00",
+      "source": "https://www.osym.gov.tr/Sayfa/SinavTakvimi"
+    },
+    {
+      "id": "kpss-ortaogretim-2026",
+      "examType": "KPSS_ORTAOGRETIM",
+      "title": "2026 KPSS Ortaöğretim",
+      "date": "2026-10-25",
+      "startsAt": "2026-10-25T10:15:00+03:00",
+      "source": "https://www.osym.gov.tr/2026-kpss-ortaogretim-pazar-gunu-yapilacak"
+    },
+    {
+      "id": "kpss-onlisans-2026",
+      "examType": "KPSS_ONLISANS",
+      "title": "2026 KPSS Ön Lisans",
+      "date": "2026-10-04",
+      "startsAt": "2026-10-04T10:15:00+03:00",
+      "source": "https://www.osym.gov.tr/kpss-on-lisans-pazar-gunu-yapilacak-20261008091433740"
+    },
+    {
+      "id": "kpss-lisans-2026",
+      "examType": "KPSS_LISANS",
+      "title": "2026 KPSS Lisans – Genel Yetenek ve Genel Kültür",
+      "date": "2026-09-06",
+      "startsAt": null,
+      "source": "https://www.osym.gov.tr/2026-kpss-lisans-sinavina-iliskin-aciklama"
+    },
+    {
+      "id": "tyt-2026",
+      "examType": "TYT",
+      "title": "2026 YKS – TYT",
+      "date": "2026-06-20",
+      "startsAt": "2026-06-20T10:15:00+03:00",
+      "source": "https://www.osym.gov.tr/universite-adaylarinin-yks-maratonu-hafta-sonu-basliyor"
+    },
+    {
+      "id": "ayt-2026",
+      "examType": "AYT",
+      "title": "2026 YKS – AYT",
+      "date": "2026-06-21",
+      "startsAt": "2026-06-21T10:15:00+03:00",
+      "source": "https://www.osym.gov.tr/universite-adaylarinin-yks-maratonu-hafta-sonu-basliyor"
+    },
+    {
+      "id": "ydt-2026",
+      "examType": "YDT",
+      "title": "2026 YKS – YDT",
+      "date": "2026-06-21",
+      "startsAt": "2026-06-21T15:45:00+03:00",
+      "source": "https://www.osym.gov.tr/universite-adaylarinin-yks-maratonu-hafta-sonu-basliyor"
+    },
+    {
+      "id": "lgs-2026",
+      "examType": "LGS",
+      "title": "2026 LGS",
+      "date": "2026-06-13",
+      "startsAt": "2026-06-13T09:30:00+03:00",
+      "source": "https://www.meb.gov.tr/lgs-kapsamindaki-merkezi-sinava-1-milyondan-fazla-ogrenci-katilacak/haber/40956/ar"
+    }
+  ]
+}

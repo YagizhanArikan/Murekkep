@@ -1,0 +1,336 @@
+<resources>
+    <string name="app_name">Murekkep</string>
+    <string name="nav_timer">Zaman</string>
+    <string name="nav_schedule">Program</string>
+    <string name="nav_home">Ana Sayfa</string>
+    <string name="nav_records">Kayıtlar</string>
+    <string name="nav_exams">Sınavlar</string>
+    <string name="settings_title">Ayarlar</string>
+    <string name="settings_appearance">Görünüm</string>
+    <string name="settings_subject_management">Ders yönetimi</string>
+    <string name="navigation_back">Geri</string>
+    <string name="theme_title">Tema</string>
+    <string name="theme_system">Sistem</string>
+    <string name="theme_light">Açık</string>
+    <string name="theme_dark">Koyu</string>
+    <string name="theme_save_error">Tema tercihi kaydedilemedi. Tekrar dene.</string>
+    <string name="subjects_title">Dersler</string>
+    <string name="default_subjects_title">Hazır dersler</string>
+    <string name="subjects_empty">Ders bulunamadı.</string>
+    <string name="subjects_load_error">Dersler yüklenemedi.</string>
+    <string name="retry">Tekrar dene</string>
+    <string name="custom_subjects_title">Özel dersler</string>
+    <string name="archived_custom_subjects_title">Arşivlenen özel dersler</string>
+    <string name="subject_archive">Arşivle</string>
+    <string name="subject_archive_title">Dersi arşivle</string>
+    <string name="subject_archive_notice">Bu dersin haftalık program blokları kaldırılacak. Çalışma kayıtların saklanacak.</string>
+    <string name="subject_archive_confirm">Arşivlemeyi onayla</string>
+    <string name="subject_restore">Geri yükle</string>
+    <string name="subject_delete_action">Kalıcı sil</string>
+    <string name="subject_delete_title">Özel dersi sil</string>
+    <string name="subject_delete_summary">“%1$s” dersi, %2$d program bloğu ve %3$d çalışma kaydı kalıcı olarak silinecek.</string>
+    <string name="subject_delete_irreversible">Bu işlem geri alınamaz.</string>
+    <string name="subject_delete_confirm">Sil</string>
+    <string name="subject_delete_unavailable">Bu ders artık silinemiyor.</string>
+    <string name="subject_delete_error">Silme işlemi tamamlanamadı. Tekrar dene.</string>
+    <string name="subject_delete_counts_changed">Bağlı kayıt sayısı değişti. Güncel sayıları kontrol edip tekrar onayla.</string>
+    <string name="subject_archive_error">Dersin arşiv durumu değiştirilemedi. Tekrar dene.</string>
+    <string name="custom_subject_add">Özel ders ekle</string>
+    <string name="custom_subject_edit">Özel dersi düzenle</string>
+    <string name="subject_edit_action">Düzenle</string>
+    <string name="subject_edit_unavailable">Bu ders artık düzenlenemiyor.</string>
+    <string name="subject_name_label">Ders adı</string>
+    <string name="subject_color_label">Ders rengi</string>
+    <string name="subject_name_length_error">Ders adı 1–40 karakter olmalı.</string>
+    <string name="subject_name_duplicate">Bu ders adı zaten kullanılıyor.</string>
+    <string name="subject_color_required">Paletten bir renk seç.</string>
+    <string name="subject_save_error">Ders kaydedilemedi. Tekrar dene.</string>
+    <string name="save">Kaydet</string>
+    <string name="cancel">Vazgeç</string>
+    <string-array name="subject_color_names">
+        <item>Lacivert</item>
+        <item>Lavanta</item>
+        <item>Mavi</item>
+        <item>Leylak</item>
+        <item>Yeşil</item>
+        <item>Gül kurusu</item>
+        <item>Kum</item>
+        <item>Turkuaz</item>
+        <item>Hardal</item>
+        <item>Adaçayı</item>
+        <item>Pembe</item>
+        <item>Gri</item>
+    </string-array>
+    <string name="onboarding_name_title">Sana nasıl hitap edelim?</string>
+    <string name="onboarding_name_label">Hitap adı</string>
+    <string name="onboarding_continue">Devam et</string>
+    <string name="onboarding_skip">Atla</string>
+    <string name="onboarding_name_length_error">Hitap adı 1–40 karakter olmalı.</string>
+    <string name="onboarding_name_save_error">Hitap adı kaydedilemedi. Tekrar dene.</string>
+    <string name="onboarding_load_error">Başlangıç ayarları okunamadı.</string>
+    <string name="onboarding_education_title">Eğitim durumun nedir?</string>
+    <string name="education_middle_school">Ortaokul</string>
+    <string name="education_high_school">Lise</string>
+    <string name="education_other_statuses">Diğer eğitim durumları</string>
+    <string name="education_grade">%1$d. sınıf</string>
+    <string name="education_graduate">Mezun</string>
+    <string name="education_university">Üniversite</string>
+    <string name="education_other">Diğer</string>
+    <string name="onboarding_education_save_error">Eğitim durumu kaydedilemedi. Tekrar dene.</string>
+    <string name="home_greeting">Merhaba.</string>
+    <string name="home_greeting_named">Merhaba, %1$s.</string>
+    <string name="subject_inactive">Etkin değil</string>
+    <string name="onboarding_preferences_title">Tercihlerini seç</string>
+    <string name="onboarding_finish">Başla</string>
+    <string name="onboarding_preferences_save_error">Tercihler kaydedilemedi. Tekrar dene.</string>
+    <string name="reminders_preference">Çalışma hatırlatmaları</string>
+    <string name="reminders_preference_hint">Hatırlatmalar kullanılabilir olduğunda bu tercih geçerli olacak.</string>
+    <string name="settings_profile">Profil</string>
+    <string name="settings_profile_edit">Profili düzenle</string>
+    <string name="profile_education_label">Eğitim durumu</string>
+    <string name="profile_optional_name">Hitap adı (isteğe bağlı)</string>
+    <string name="profile_name_length_error">Hitap adı en fazla 40 karakter olmalı.</string>
+    <string name="onboarding_program_note">Derslerini haftalık bir programla planlayabilirsin. İstersen buna daha sonra başlayabilirsin.</string>
+    <string-array name="schedule_days">
+        <item>Pazartesi</item>
+        <item>Salı</item>
+        <item>Çarşamba</item>
+        <item>Perşembe</item>
+        <item>Cuma</item>
+        <item>Cumartesi</item>
+        <item>Pazar</item>
+    </string-array>
+    <string-array name="schedule_days_short">
+        <item>Pzt</item>
+        <item>Sal</item>
+        <item>Çar</item>
+        <item>Per</item>
+        <item>Cum</item>
+        <item>Cmt</item>
+        <item>Paz</item>
+    </string-array>
+    <string name="schedule_short_blocks">Kısa bloklar</string>
+    <string name="schedule_load_error">Program yüklenemedi.</string>
+    <string name="schedule_empty_day">Bu gün için program bloğu yok.</string>
+    <string name="schedule_no_subjects">Blok eklemek için Ayarlar’dan bir dersi etkinleştir.</string>
+    <string name="schedule_add">Program bloğu ekle</string>
+    <string name="schedule_edit">Program bloğunu düzenle</string>
+    <string name="schedule_day">Gün</string>
+    <string name="schedule_subject_required">Etkin bir ders seç</string>
+    <string name="schedule_start">Başlangıç saati</string>
+    <string name="schedule_end">Bitiş saati</string>
+    <string name="schedule_time_hint">Örnek: 09:00–09:45. 5 dakikalık adımlarla gir.</string>
+    <string name="schedule_questions">Soru hedefi (isteğe bağlı)</string>
+    <string name="schedule_note">Açıklama (isteğe bağlı)</string>
+    <string name="schedule_question_count">%1$d soru</string>
+    <string name="schedule_invalid_time">Saatleri 00:00–24:00 aralığında, 5 dakikalık adımlarla gir. Bitiş başlangıçtan sonra olmalı.</string>
+    <string name="schedule_questions_error">Soru hedefi 1–9999 arasında olmalı.</string>
+    <string name="schedule_overlap">%1$s bloğuyla çakışıyor (%2$s–%3$s).</string>
+    <string name="schedule_block_unavailable">Bu blok artık bulunamıyor.</string>
+    <string name="schedule_save_error">Program bloğu kaydedilemedi. Tekrar dene.</string>
+    <string name="schedule_delete_action">Program bloğunu sil</string>
+    <string name="schedule_delete_message">%1$s dersinin bu program bloğu silinecek.</string>
+    <string name="schedule_delete_error">Program bloğu silinemedi. Tekrar dene.</string>
+    <string name="records_previous_day">Önceki gün</string>
+    <string name="records_next_day">Sonraki gün</string>
+    <string name="records_choose_date">Takvimi aç</string>
+    <string name="records_select_date">Tarihi seç</string>
+    <string name="records_add">Yeni kayıt</string>
+    <string name="records_edit">Kaydı düzenle</string>
+    <string name="records_edit_subject">%1$s kaydını düzenle</string>
+    <string name="records_delete_subject">%1$s kaydını sil</string>
+    <string name="records_undo">Geri al</string>
+    <string name="records_deleted">Kayıt silindi.</string>
+    <string name="records_restored">Kayıt geri alındı.</string>
+    <string name="records_saved">Kayıt eklendi.</string>
+    <string name="records_updated">Kayıt güncellendi.</string>
+    <string name="records_edit_locked">Üç saatlik düzenleme süresi doldu.</string>
+    <string name="records_total_questions">Toplam soru</string>
+    <string name="records_total_minutes">Toplam dakika</string>
+    <string name="records_question_count">%1$d soru</string>
+    <string name="records_minute_count">%1$d dk</string>
+    <string name="records_empty">Bu gün için çalışma kaydı yok.</string>
+    <string name="records_no_subjects">Kayıt eklemek için Ayarlar’dan bir dersi etkinleştir.</string>
+    <string name="records_choose_subject">Etkin bir ders seç</string>
+    <string name="records_questions">Soru sayısı</string>
+    <string name="records_minutes">Süre (dakika)</string>
+    <string name="records_topic">Konu (isteğe bağlı)</string>
+    <string name="records_note">Not (isteğe bağlı)</string>
+    <string name="records_questions_error">Soru sayısı 1–9999 arasında olmalı.</string>
+    <string name="records_minutes_error">Süre 1–1440 dakika arasında olmalı.</string>
+    <string name="records_topic_error">Konu en fazla 100 karakter olabilir.</string>
+    <string name="records_note_error">Not en fazla 500 karakter olabilir.</string>
+    <string name="records_measurement_error">Soru sayısı veya süre gir.</string>
+    <string name="records_daily_limit">Günlük toplam süre 1440 dakikayı aşamaz.</string>
+    <string name="records_load_error">Çalışma kayıtları yüklenemedi.</string>
+    <string name="records_save_error">Kayıt kaydedilemedi. Tekrar dene.</string>
+    <string name="records_delete_error">Kayıt silinemedi. Tekrar dene.</string>
+    <string name="records_restore_error">Kayıt geri alınamadı. Bağlı ders ve günlük süreyi kontrol et.</string>
+    <string name="records_unavailable">Bu kayıt artık bulunamıyor.</string>
+    <string name="records_discard_title">Değişiklikler silinsin mi?</string>
+    <string name="records_discard_message">Kaydedilmemiş değişikliklerin var.</string>
+    <string name="records_discard">Değişiklikleri sil</string>
+    <string name="records_keep_editing">Düzenlemeye devam et</string>
+    <string name="stats_daily_summary">Günlük ilerleme</string>
+    <string name="stats_question_target">Soru hedefi</string>
+    <string name="stats_duration_target">Süre hedefi</string>
+    <string name="stats_questions_unit">soru</string>
+    <string name="stats_minutes_unit">dk</string>
+    <string name="stats_questions_toggle">Soru</string>
+    <string name="stats_minutes_toggle">Süre</string>
+    <string name="stats_subject_progress">Ders bazında ilerleme</string>
+    <string name="stats_outside_program">Program dışı çalışmalar</string>
+    <string name="stats_next_study">Sıradaki çalışma</string>
+    <string name="stats_no_next_study">Bugün için sırada çalışma yok.</string>
+    <string name="stats_no_program">Bu gün için program hedefi yok.</string>
+    <string name="stats_weekly_title">Haftalık istatistikler</string>
+    <string name="stats_load_error">İstatistikler yüklenemedi.</string>
+    <string name="stats_actual_target">%1$d / %2$d %3$s</string>
+    <string name="stats_amount">%1$d %2$s</string>
+    <string name="stats_goal_contribution">Hedefe katkı %%%1$d</string>
+    <string name="stats_previous_week">Önceki hafta</string>
+    <string name="stats_next_week">Sonraki hafta</string>
+    <string name="stats_total">Haftalık toplam</string>
+    <string name="stats_daily_average">Günlük ortalama</string>
+    <string name="stats_average_amount">%1$s %2$s/gün</string>
+    <string name="stats_week_goal">Haftanın hedefine ilerleme</string>
+    <string name="stats_week_to_date_goal">Bugüne kadarki hedefe uyum</string>
+    <string name="stats_week_ratio">%%%1$d · %2$d / %3$d %4$s</string>
+    <string name="stats_no_week_goal">Bu hafta seçili ölçütte hedef yok.</string>
+    <string name="stats_no_goal_to_date">Bugüne kadar seçili ölçütte hedef yok.</string>
+    <string name="stats_week_chart">Günlük hedef ve çalışma</string>
+    <string name="stats_actual_legend">Gerçekleşen</string>
+    <string name="stats_target_legend">Hedef</string>
+    <string name="stats_chart_values">%1$s · Gerçekleşen %2$d · Hedef %3$d %4$s</string>
+    <string name="timer_pomodoro">Pomodoro</string>
+    <string name="timer_countdown">Geri sayım</string>
+    <string name="timer_focus">Çalışma</string>
+    <string name="timer_short_break">Kısa mola</string>
+    <string name="timer_long_break">Uzun mola</string>
+    <string name="timer_ready">Başlamaya hazır</string>
+    <string name="timer_loading">Sayaç yükleniyor</string>
+    <string name="timer_running">Sayaç çalışıyor</string>
+    <string name="timer_paused">Duraklatıldı</string>
+    <string name="timer_paused_time">Duraklatıldı · %1$s</string>
+    <string name="timer_finished">Süre doldu</string>
+    <string name="timer_start">Başlat</string>
+    <string name="timer_pause">Duraklat</string>
+    <string name="timer_resume">Devam et</string>
+    <string name="timer_stop">Sonlandır</string>
+    <string name="timer_next_phase">Sonraki aşamayı başlat</string>
+    <string name="timer_round_label">Döngü %1$d / %2$d</string>
+    <string name="timer_settings">Süre ve uyarı ayarları</string>
+    <string name="timer_focus_minutes">Çalışma (dk)</string>
+    <string name="timer_short_minutes">Kısa mola (dk)</string>
+    <string name="timer_long_minutes">Uzun mola (dk)</string>
+    <string name="timer_rounds">Çalışma turu</string>
+    <string name="timer_hours">Saat</string>
+    <string name="timer_minutes">Dakika</string>
+    <string name="timer_auto_break">Molayı otomatik başlat</string>
+    <string name="timer_auto_focus">Çalışmayı otomatik başlat</string>
+    <string name="timer_finish_alert">Bitiş uyarısı</string>
+    <string name="timer_sound">Uyarı sesi</string>
+    <string name="timer_vibration">Titreşim</string>
+    <string name="timer_countdown_invalid">1 dakika ile 23 saat 59 dakika arasında süre gir. Ara uyarı aralığı 1–999 dakika olabilir.</string>
+    <string name="timer_pomodoro_invalid">Süreler 1–999 dakika, çalışma turu 1–99 arasında olmalı.</string>
+    <string name="timer_notifications_hint">Sayaç çalışmaya devam eder. Uyarıları almak ve sayacı bildirimden yönetmek için bildirimlere izin ver.</string>
+    <string name="timer_notifications_button">Bildirim iznini aç</string>
+    <string name="timer_exact_hint">Hassas alarm erişimi kapalı. Ekran kapalıyken uyarılar gecikebilir.</string>
+    <string name="timer_exact_button">Hassas alarm erişimini aç</string>
+    <string name="timer_storage_error">Sayaç bilgileri kaydedilemedi veya okunamadı. Tekrar dene.</string>
+    <string name="timer_background_start_error">Arka plan hizmeti başlatılamadı. Sayaç ve planlanan uyarılar kullanılabilir.</string>
+    <string name="timer_status_channel">Sayaç kontrolü</string>
+    <string name="timer_alert_channel">Sayaç uyarıları</string>
+    <string name="timer_alert_finish">Sayaç süresi doldu</string>
+    <string name="exams_upcoming">Yaklaşan resmî sınavlar</string>
+    <string name="exams_undated">Tarihi bulunmayan sınavlar</string>
+    <string name="exams_custom_section">Özel sınavlar</string>
+    <string name="exams_finished_section">Biten sınavlar</string>
+    <string name="exams_catalog_info">Resmî takvim %1$s tarihinde doğrulandı. Yeni tarihler uygulama güncellemesiyle gelir.</string>
+    <string name="exams_catalog_error">Resmî sınav takvimi açılamadı.</string>
+    <string name="exams_custom_error">Özel sınavlar yüklenemedi.</string>
+    <string name="exams_finished">Bitti</string>
+    <string name="exams_date_unknown">Sınav tarihi katalogda yok.</string>
+    <string name="exams_turkey_time">%1$s (Türkiye saati)</string>
+    <string name="exams_days">Gün</string>
+    <string name="exams_minutes">Dakika</string>
+    <string name="exams_seconds">Saniye</string>
+    <string name="exams_add">Özel sınav ekle</string>
+    <string name="exams_edit">Özel sınavı düzenle</string>
+    <string name="exams_edit_named">%1$s sınavını düzenle</string>
+    <string name="exams_delete">Özel sınavı sil</string>
+    <string name="exams_delete_named">%1$s sınavını sil</string>
+    <string name="exams_delete_prompt">“%1$s” takvimden silinecek.</string>
+    <string name="exams_name">Sınav adı</string>
+    <string name="exams_date">Tarih</string>
+    <string name="exams_time">Saat (SS:DD)</string>
+    <string name="exams_name_error">Sınav adı 1–100 karakter olmalı.</string>
+    <string name="exams_time_error">Cihazın saat dilimine uygun bir saat gir (ör. 10:15).</string>
+    <string name="exams_save_error">Sınav kaydedilemedi. Tekrar dene.</string>
+    <string name="exams_delete_error">Sınav silinemedi. Tekrar dene.</string>
+    <string name="exams_unavailable">Bu sınav artık bulunamıyor.</string>
+    <string name="reminder_settings_title">Bildirimler</string>
+    <string name="reminder_master">Çalışma hatırlatmaları</string>
+    <string name="reminder_permission_message">Bildirimleri alabilmek için Android bildirim iznini açabilirsin.</string>
+    <string name="reminder_permission_action">Bildirim iznini yönet</string>
+    <string name="reminder_window_start">Başlangıç saati</string>
+    <string name="reminder_window_end">Bitiş saati</string>
+    <string name="reminder_window_hint">Başlangıç ve bitiş aynıysa bildirimler tüm gün açık olur.</string>
+    <string name="reminder_lesson">Ders hatırlatması</string>
+    <string name="reminder_missing">Kayıt eksikliği</string>
+    <string name="reminder_inactivity">Hareketsizlik</string>
+    <string name="reminder_summary">Günlük özet</string>
+    <string name="reminder_empty">Program boşken de hatırlat</string>
+    <string name="reminder_lead">Dersten önce</string>
+    <string name="reminder_idle">Hareketsizlik süresi</string>
+    <string name="reminder_limit">Günlük motivasyon sınırı</string>
+    <string name="reminder_tone">Bildirim üslubu</string>
+    <string name="reminder_minutes_value">%1$d dakika</string>
+    <string name="reminder_hours_value">%1$d saat</string>
+    <string name="reminder_serious">Ciddi</string>
+    <string name="reminder_friendly">Samimi</string>
+    <string name="reminder_playful">Esprili</string>
+    <string name="reminder_message_lesson">%1$s çalışma bloğun yakında başlayacak.</string>
+    <string name="reminder_message_summary">Bugün %1$d çalışma kaydı ekledin.</string>
+    <string name="reminder_message_missing">Bugünkü çalışmanı kaydetmek istersen kayıt ekranı hazır.</string>
+    <string name="reminder_message_inactive">Hazır olduğunda kısa bir çalışmayla devam edebilirsin.</string>
+    <string name="reminder_title_serious">Çalışma hatırlatması</string>
+    <string name="reminder_title_friendly">Mürekkep’ten bir hatırlatma</string>
+    <string name="reminder_title_playful">Defterden küçük bir dürtü</string>
+    <string name="reset_title">Veri yönetimi</string>
+    <string name="reset_records">Yalnızca çalışma kayıtlarını sil</string>
+    <string name="reset_all">Tüm verileri sıfırla</string>
+    <string name="reset_records_prompt">Tüm çalışma kayıtların silinecek. Derslerin, programın, sınavların ve ayarların korunacak.</string>
+    <string name="reset_all_prompt">Derslerin, programın, kayıtların, özel sınavların ve ayarların silinecek. Aktif sayaç duracak ve uygulama ilk açılışa dönecek.</string>
+    <string name="reset_confirm">Kalıcı olarak sil</string>
+    <string name="reset_records_done">Çalışma kayıtları silindi.</string>
+    <string name="reset_error">İşlem tamamlanamadı. Kalan adımları tamamlamak için tekrar dene.</string>
+    <string name="stitch_timer_circular">Dairesel sayaç</string>
+    <string name="stitch_timer_linear">Çizgisel sayaç</string>
+    <string name="stitch_subject_distribution">Ders dağılımı</string>
+    <string name="stitch_timer_focus">Odak</string>
+    <string name="stitch_timer_short">Kısa ara</string>
+    <string name="stitch_timer_long">Uzun ara</string>
+    <string name="stitch_timer_minutes">%1$d dk</string>
+    <string name="stitch_select_subject">Ders seç</string>
+    <string name="stitch_no_target">Yok</string>
+    <string name="home_stitch_duration">Çalışma süresi</string>
+    <string name="home_stitch_next">Sıradaki</string>
+    <string name="home_stitch_unplanned">Program dışı</string>
+    <string name="home_stitch_question_fraction">%1$d / %2$d</string>
+    <string name="exams_to_day">Sınav gününe · Türkiye saati</string>
+    <string name="exams_today_hour_unknown">Sınav bugün · Başlangıç saati açıklanmadı</string>
+    <string name="home_week_range">%1$s – %2$s</string>
+    <string name="home_week_total">Hafta toplamı · %1$s</string>
+    <string name="zen_range_duration">%1$d dk</string>
+    <string name="zen_confirm_time">Tamam</string>
+    <string name="zen_invalid_range">Bitiş saati başlangıçtan sonra olmalı.</string>
+    <string name="zen_saved_duration">Kayıtlı süre · %1$s dk</string>
+    <string name="zen_clear_duration">Süreyi kaldır</string>
+    <string name="zen_today_subjects">Günün dersleri</string>
+    <string name="zen_exam_next">En yakın</string>
+    <string name="zen_profile_name">Hitap ismi</string>
+    <string name="zen_profile_education">Eğitim durumu</string>
+</resources>
+
+
