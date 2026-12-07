@@ -1,0 +1,22 @@
+*.iml
+.gradle/
+/.idea/
+**/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+.DS_Store
+local.properties
+
+# Dağıtım çıktıları ve imzalama anahtarları
+*.apk
+*.aab
+*.jks
+*.keystore
+/keystore.properties
+
+# Yerel tasarım referansları ve önceki UI belgesi
+/context/ui-references/
+/context/new-ui-references/
+/context/final-ui/
+/context/ui-context.md
